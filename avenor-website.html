@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="AVENOR — premium minimalist streetwear and everyday essentials.">
+<title>AVENOR — Beyond the Ordinary</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f4f0e8;--white:#fffefa;--brown:#30251e;--olive:#77785d;--gold:#ad9670;--muted:#898477;--line:#ded8cc}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--cream);color:var(--brown);font-family:'DM Sans',sans-serif}button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}
+.announcement{background:var(--brown);color:var(--cream);text-align:center;padding:10px;font-size:10px;letter-spacing:2px}
+nav{height:76px;padding:0 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);background:var(--cream);position:sticky;top:0;z-index:10}
+.logo{font-family:'Playfair Display',serif;font-size:28px;letter-spacing:5px;font-weight:700}.nav-links{display:flex;gap:34px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}.nav-links a:hover{color:var(--olive)}.nav-actions{display:flex;gap:22px;align-items:center}.icon-btn{background:none;border:none;color:var(--brown);font-size:12px;letter-spacing:1px}.menu-toggle{display:none}
+.hero{min-height:610px;display:grid;grid-template-columns:1fr 1fr;padding:45px 7%;gap:45px;align-items:center}.hero-content{max-width:510px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--olive);text-transform:uppercase;margin-bottom:24px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(48px,6vw,83px);line-height:1.08;font-weight:500;margin-bottom:25px}.hero h1 span{color:var(--olive)}.hero p{color:#766e63;font-size:13px;line-height:2;max-width:390px;margin-bottom:35px}
+.primary-btn{display:inline-block;background:var(--brown);color:white;padding:17px 29px;border:1px solid var(--brown);font-size:10px;letter-spacing:2px;text-transform:uppercase;transition:.25s}.primary-btn:hover{background:transparent;color:var(--brown)}
+.hero-image{width:100%;height:520px;object-fit:cover;object-position:center}.section{padding:90px 7%}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}.section-heading h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:500}.section-heading p{color:var(--muted);font-size:12px;margin-top:9px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}.filter-btn{padding:10px 19px;border:1px solid var(--line);background:transparent;color:var(--brown);font-size:10px;letter-spacing:1px;text-transform:uppercase}.filter-btn.active,.filter-btn:hover{background:var(--brown);color:white}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product-card{overflow:hidden}.image-wrap{overflow:hidden}.product-image{width:100%;height:330px;object-fit:cover;background:#e7e1d6;display:block;transition:transform .4s}.product-card:hover .product-image{transform:scale(1.035)}.product-info{padding:17px 2px}.product-info h3{font-size:12px;font-weight:600;margin-bottom:9px}.product-info p{font-size:12px;color:var(--olive)}.product-info button{width:100%;padding:12px;background:transparent;border:1px solid var(--brown);color:var(--brown);margin-top:15px;font-size:10px;letter-spacing:1px;text-transform:uppercase}.product-info button:hover{background:var(--brown);color:white}
+.story{background:var(--brown);color:var(--cream);display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:70px}.story img{width:100%;height:450px;object-fit:cover}.story h2{font-family:'Playfair Display',serif;font-size:49px;font-weight:500;line-height:1.2;margin-bottom:25px}.story p{color:#c6bfb2;font-size:13px;line-height:2;max-width:440px;margin-bottom:30px}.story .primary-btn{background:var(--cream);color:var(--brown);border-color:var(--cream)}
+.newsletter{text-align:center;padding:100px 20px}.newsletter h2{font-family:'Playfair Display',serif;font-size:42px;font-weight:500;margin-bottom:15px}.newsletter p{color:var(--muted);font-size:12px;margin-bottom:27px}.newsletter form{display:flex;max-width:430px;margin:auto}.newsletter input{flex:1;min-width:0;padding:15px;background:transparent;border:1px solid var(--line);outline:none}.newsletter button{background:var(--brown);color:white;border:none;padding:0 22px;font-size:10px;letter-spacing:1px}
+footer{background:var(--brown);color:var(--cream);padding:45px 7%;display:flex;justify-content:space-between;align-items:center;gap:20px}footer p{font-size:10px;color:#c6bfb2}
+.cart-panel{position:fixed;right:-420px;top:0;height:100vh;width:min(390px,100%);background:var(--white);z-index:30;padding:30px;transition:right .3s;box-shadow:-10px 0 30px #00000015;overflow-y:auto}.cart-panel.open{right:0}.cart-top{display:flex;justify-content:space-between;margin-bottom:30px}.cart-top h2{font-family:'Playfair Display',serif;font-weight:500}.close-btn{background:none;border:none;font-size:23px}.cart-item{border-bottom:1px solid var(--line);padding:15px 0;font-size:12px;display:flex;justify-content:space-between;gap:10px}.cart-item button{background:none;border:none;color:#9b5447;font-size:11px}.cart-total{display:flex;justify-content:space-between;margin-top:30px;font-weight:600}.cart-empty{color:var(--muted);font-size:13px;padding:30px 0}.cart-checkout{width:100%;margin-top:25px;padding:16px;border:0;background:var(--brown);color:white;letter-spacing:1px;font-size:11px}
+@media(max-width:850px){.nav-links{display:none;position:absolute;top:76px;left:0;width:100%;background:var(--cream);padding:25px;flex-direction:column}.nav-links.show{display:flex}.menu-toggle{display:block}.hero{grid-template-columns:1fr}.hero-image{height:420px}.products{grid-template-columns:repeat(2,1fr)}.story{grid-template-columns:1fr;gap:35px}}
+@media(max-width:480px){.section{padding:65px 5%}.hero{padding:40px 5%}.hero-image{height:350px}.products{gap:12px}.product-image{height:230px}.section-heading h2{font-size:32px}.story h2{font-size:38px}footer{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<div class="announcement">COMPLIMENTARY SHIPPING ON SELECT ORDERS · AVENOR</div>
+<nav>
+  <a href="#" class="logo">AVENOR</a>
+  <div class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#story">Our Story</a><a href="#contact">Contact</a></div>
+  <div class="nav-actions"><button class="icon-btn" onclick="toggleCart()">BAG (<span id="cartCount">0</span>)</button><button class="icon-btn menu-toggle" onclick="toggleMenu()">MENU</button></div>
+</nav>
+<section class="hero" id="home">
+  <div class="hero-content"><div class="eyebrow">THE NEW STANDARD · EST. 2026</div><h1>Less, but<br><span>better.</span></h1><p>Thoughtfully designed essentials. A refined approach to everyday clothing. Discover a new expression of modern style.</p><a href="#shop" class="primary-btn">Explore Collection</a></div>
+  <img class="hero-image" src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1100&q=85" alt="Premium fashion editorial">
+</section>
+<section class="section" id="shop">
+  <div class="section-heading"><div><div class="eyebrow">CURATED FOR YOU</div><h2>The Collection</h2><p>Everyday essentials. Elevated.</p></div><p>01 — 04 / COLLECTION</p></div>
+  <div class="filters"><button class="filter-btn active" onclick="filterProducts('all',this)">All</button><button class="filter-btn" onclick="filterProducts('tshirt',this)">T-Shirts</button><button class="filter-btn" onclick="filterProducts('hoodie',this)">Hoodies</button><button class="filter-btn" onclick="filterProducts('essential',this)">Essentials</button></div>
+  <div class="products" id="productGrid"></div>
+</section>
+<section class="section story" id="story">
+  <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1000&q=85" alt="Fashion editorial">
+  <div><div class="eyebrow">THE AVENOR PHILOSOPHY</div><h2>Designed to<br>outlast trends.</h2><p>AVENOR is built around a simple idea: clothing should feel considered, effortless and timeless. We believe in clean design, thoughtful details and a less-is-more approach.</p><a href="#shop" class="primary-btn">Discover More</a></div>
+</section>
+<section class="newsletter" id="contact"><div class="eyebrow">STAY CONNECTED</div><h2>Be part of AVENOR.</h2><p>Get updates on collections and upcoming releases.</p><form onsubmit="subscribe(event)"><input type="email" id="email" placeholder="Your email address" required><button type="submit">JOIN US</button></form></section>
+<footer><div class="logo">AVENOR</div><p>BEYOND THE ORDINARY.</p><p>© 2026 AVENOR. DEMO STOREFRONT.</p></footer>
+<div class="cart-panel" id="cartPanel"><div class="cart-top"><h2>Your Bag</h2><button class="close-btn" onclick="toggleCart()">×</button></div><div id="cartItems"></div><div class="cart-total"><span>Total</span><span id="cartTotal">₹0</span></div><button class="cart-checkout" onclick="checkout()">CONTINUE</button><p style="font-size:10px;color:#898477;margin-top:12px">Demo only. No real payments are processed.</p></div>
+<script>
+const products=[
+{id:1,name:"Essential Oversized Tee",category:"tshirt",price:799,image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=700&q=85"},
+{id:2,name:"Signature Hoodie",category:"hoodie",price:1499,image:"https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=700&q=85"},
+{id:3,name:"Everyday Essential",category:"essential",price:899,image:"https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=700&q=85"},
+{id:4,name:"Studio Graphic Tee",category:"tshirt",price:999,image:"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=700&q=85"}];
+let cart=[];
+function renderProducts(items=products){document.getElementById("productGrid").innerHTML=items.map(p=>`<article class="product-card"><div class="image-wrap"><img class="product-image" src="${p.image}" alt="${p.name}" loading="lazy"></div><div class="product-info"><h3>${p.name}</h3><p>₹${p.price.toLocaleString("en-IN")}</p><button onclick="addToCart(${p.id})">Add to bag</button></div></article>`).join("")}
+function filterProducts(category,button){document.querySelectorAll(".filter-btn").forEach(b=>b.classList.remove("active"));button.classList.add("active");renderProducts(category==="all"?products:products.filter(p=>p.category===category))}
+function addToCart(id){const p=products.find(x=>x.id===id),old=cart.find(x=>x.id===id);if(old)old.quantity++;else cart.push({...p,quantity:1});updateCart()}
+function removeFromCart(id){cart=cart.filter(p=>p.id!==id);updateCart()}
+function changeQuantity(id,n){const p=cart.find(x=>x.id===id);if(!p)return;p.quantity+=n;if(p.quantity<=0)removeFromCart(id);else updateCart()}
+function updateCart(){document.getElementById("cartCount").textContent=cart.reduce((s,p)=>s+p.quantity,0);document.getElementById("cartItems").innerHTML=cart.length?cart.map(p=>`<div class="cart-item"><div><strong>${p.name}</strong><br><br>₹${p.price.toLocaleString("en-IN")} × ${p.quantity}<br><br><button onclick="changeQuantity(${p.id},-1)">−</button> &nbsp;${p.quantity}&nbsp; <button onclick="changeQuantity(${p.id},1)">+</button> &nbsp;<button onclick="removeFromCart(${p.id})">Remove</button></div><strong>₹${(p.price*p.quantity).toLocaleString("en-IN")}</strong></div>`).join(""):'<p class="cart-empty">Your bag is currently empty.</p>';const total=cart.reduce((s,p)=>s+p.price*p.quantity,0);document.getElementById("cartTotal").textContent="₹"+total.toLocaleString("en-IN")}
+function toggleCart(){document.getElementById("cartPanel").classList.toggle("open")}
+function toggleMenu(){document.getElementById("navLinks").classList.toggle("show")}
+function checkout(){if(!cart.length){alert("Your bag is empty.");return}alert("This is a demo storefront. Real checkout has not been connected yet.")}
+function subscribe(e){e.preventDefault();alert("Thanks for your interest in AVENOR! Newsletter signup is a demo.");document.getElementById("email").value=""}
+renderProducts();updateCart();
+</script>
+</body>
+</html>
